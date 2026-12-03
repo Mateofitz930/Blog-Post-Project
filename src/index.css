@@ -1,0 +1,76 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
+:root {
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #28252a;
+  background: #f7f4f0;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  --page-bg: #f7f4f0;
+  --surface: #ffffff;
+  --surface-soft: #f1e9e4;
+  --text: #28252a;
+  --muted: #706a70;
+  --border: #e4dce0;
+  --accent: #6f344b;
+  --accent-hover: #542638;
+  --accent-soft: #f4e9ee;
+  --shadow: 0 12px 35px rgba(48, 28, 37, 0.055);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --page-bg: #171519;
+  --surface: #211e24;
+  --surface-soft: #2b252e;
+  --text: #f5eff4;
+  --muted: #b6abb7;
+  --border: #3b333f;
+  --accent: #e2a7bf;
+  --accent-hover: #f0c3d4;
+  --accent-soft: #34232d;
+  --shadow: 0 12px 35px rgba(0, 0, 0, 0.18);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  background: var(--page-bg);
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--page-bg);
+  color: var(--text);
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+button, input, textarea, select {
+  font: inherit;
+}
+
+button, a, select {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a {
+  color: inherit;
+}
+
+button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+::selection {
+  background: var(--accent-soft);
+}
